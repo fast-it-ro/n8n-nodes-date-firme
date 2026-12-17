@@ -18,7 +18,7 @@ The node can also be used as a tool by n8n AI agents.
 
 ## Credentials
 
-The node needs a MentorSync API key (`ms_` followed by 40 hex characters). Ask for a key at https://mentorsync.ro/date-firme. A key has 100 lookups a month.
+The node needs a MentorSync API key (`ms_` followed by 40 hex characters). Get one free by e-mail at https://mentorsync.ro/date-firme#cheie: enter your address, open the link, copy the key. A key has 100 lookups a month.
 
 In n8n, create a **Date Firme (MentorSync) API** credential and paste the key. The credential test checks the key without using up a lookup.
 

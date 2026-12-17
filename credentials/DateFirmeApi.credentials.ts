@@ -22,7 +22,7 @@ export class DateFirmeApi implements ICredentialType {
 			typeOptions: { password: true },
 			required: true,
 			default: '',
-			description: 'Your MentorSync key: ms_ followed by 40 hex characters. Ask for one at https://mentorsync.ro/date-firme.',
+			description: 'Your MentorSync key: ms_ followed by 40 hex characters. Get one free by e-mail at https://mentorsync.ro/date-firme#cheie.',
 		},
 	];
 
