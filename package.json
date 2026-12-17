@@ -1,12 +1,28 @@
 {
   "name": "n8n-nodes-date-firme",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for Romanian company data by CUI (fiscal code) from ANAF: name, trade register number, address, VAT status, e-Factura registration, inactive or deleted status.",
   "license": "MIT",
   "homepage": "https://mentorsync.ro/date-firme",
-  "keywords": ["n8n-community-node-package", "n8n", "romania", "cui", "cif", "anaf", "company data", "vat", "e-factura"],
-  "author": {"name": "MentorSync", "email": "office@fast-it.ro"},
-  "repository": {"type": "git", "url": "https://github.com/gondas33/n8n-nodes-date-firme.git"},
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "romania",
+    "cui",
+    "cif",
+    "anaf",
+    "company data",
+    "vat",
+    "e-factura"
+  ],
+  "author": {
+    "name": "MentorSync",
+    "email": "office@fast-it.ro"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gondas33/n8n-nodes-date-firme.git"
+  },
   "scripts": {
     "build": "n8n-node build",
     "build:watch": "tsc --watch",
@@ -16,12 +32,19 @@
     "release": "n8n-node release",
     "prepublishOnly": "n8n-node prerelease"
   },
-  "files": ["dist", "!dist/tsconfig.tsbuildinfo"],
+  "files": [
+    "dist",
+    "!dist/tsconfig.tsbuildinfo"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
-    "credentials": ["dist/credentials/DateFirmeApi.credentials.js"],
-    "nodes": ["dist/nodes/DateFirme/DateFirme.node.js"]
+    "credentials": [
+      "dist/credentials/DateFirmeApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/DateFirme/DateFirme.node.js"
+    ]
   },
   "devDependencies": {
     "@n8n/node-cli": "^1.7.2",
