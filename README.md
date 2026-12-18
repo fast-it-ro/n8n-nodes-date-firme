@@ -52,4 +52,4 @@ Built with `@n8n/node-cli` 1.7 and tested with n8n 3.6. No runtime dependencies.
 
 - [Date Firme API and demo](https://mentorsync.ro/date-firme)
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
-- Same data as an MCP server for AI assistants: `https://api.mentorsync.ro/mcp` (`ro.mentorsync/date-firme` in the MCP Registry)
+- Same data as an MCP server for AI assistants: `https://api.mentorsync.ro/mcp` (`ro.fast-it/date-firme` in the MCP Registry)

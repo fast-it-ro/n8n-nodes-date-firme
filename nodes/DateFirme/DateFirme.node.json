@@ -5,10 +5,10 @@
 	"categories": ["Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
-			{ "url": "https://github.com/gondas33/n8n-nodes-date-firme?tab=readme-ov-file#credentials" }
+			{ "url": "https://github.com/fast-it-ro/n8n-nodes-date-firme?tab=readme-ov-file#credentials" }
 		],
 		"primaryDocumentation": [
-			{ "url": "https://github.com/gondas33/n8n-nodes-date-firme?tab=readme-ov-file" }
+			{ "url": "https://github.com/fast-it-ro/n8n-nodes-date-firme?tab=readme-ov-file" }
 		]
 	}
 }

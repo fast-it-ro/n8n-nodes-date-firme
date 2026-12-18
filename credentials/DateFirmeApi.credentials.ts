@@ -12,7 +12,7 @@ export class DateFirmeApi implements ICredentialType {
 
 	icon = { light: 'file:../nodes/DateFirme/dateFirme.svg', dark: 'file:../nodes/DateFirme/dateFirme.dark.svg' } as const;
 
-	documentationUrl = 'https://github.com/gondas33/n8n-nodes-date-firme?tab=readme-ov-file#credentials';
+	documentationUrl = 'https://github.com/fast-it-ro/n8n-nodes-date-firme?tab=readme-ov-file#credentials';
 
 	properties: INodeProperties[] = [
 		{

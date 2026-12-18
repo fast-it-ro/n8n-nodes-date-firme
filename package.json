@@ -16,12 +16,12 @@
     "e-factura"
   ],
   "author": {
-    "name": "MentorSync",
+    "name": "Fast IT",
     "email": "office@fast-it.ro"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gondas33/n8n-nodes-date-firme.git"
+    "url": "git+https://github.com/fast-it-ro/n8n-nodes-date-firme.git"
   },
   "scripts": {
     "build": "n8n-node build",
