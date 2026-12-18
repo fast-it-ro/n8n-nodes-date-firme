@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Published by Fast IT: source moved to github.com/fast-it-ro/n8n-nodes-date-firme.
+
 ## 0.1.1
 
 - First release on npm, published from GitHub Actions with provenance.

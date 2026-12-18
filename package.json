@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-date-firme",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "n8n node for Romanian company data by CUI (fiscal code) from ANAF: name, trade register number, address, VAT status, e-Factura registration, inactive or deleted status.",
   "license": "MIT",
   "homepage": "https://mentorsync.ro/date-firme",
